@@ -1,0 +1,16 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Laptop",
+      "category": "Electronics",
+      "price": 25000
+    },
+    {
+      "id": 2,
+      "name": "Notebook",
+      "category": "Stationery",
+      "price": 50
+    }
+  ]
+}
